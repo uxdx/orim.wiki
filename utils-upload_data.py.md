@@ -13,6 +13,7 @@
 
 * upload_video(title:str, uploadDate:datetime.datetime ,videoId:str,url:str,thumbnail:str, category:str, channel_name:str, Ranking:int, channelId:str,channelurl:str,Img_channel:str):
 > db의 video 부분에 영상 정보를 저장하는 함수
+
 > db에는 video의 비디오 고유 ID에 저장된다.
 
 * action():
